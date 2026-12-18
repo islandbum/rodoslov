@@ -1,0 +1,4 @@
+interface:
+  display_name: "Родослов"
+  short_description: "От семейного рассказа до архивной записи и древа"
+  default_prompt: "$rodoslov запусти поиск"
